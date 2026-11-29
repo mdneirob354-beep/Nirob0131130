@@ -44,7 +44,7 @@ input:focus,textarea:focus{border-color:var(--ac)}textarea{min-height:80px;resiz
 </head>
 <body>
 <div class="ov" id="load"><div class="spin"></div><p id="loadText">লোড হচ্ছে...</p></div>
-
+  
 <section id="login" hidden>
  <form class="authbox box" id="lf" novalidate>
   <h2>অ্যাডমিন লগইন</h2>
